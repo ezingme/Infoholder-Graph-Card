@@ -1,0 +1,7 @@
+{
+  "name": "Infoholder Graph Card",
+  "description": "A relationship intelligence system transforming business cards into a knowledge graph.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
